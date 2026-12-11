@@ -15,6 +15,25 @@ Chai Wah Wu proposed the first conjecture in his October 21, 2019 comment on OEI
 
 The equality is asserted for every integer $n\ge 0$, including $n=0$.
 
+## Source attribution
+
+Authors: Chai Wah Wu
+
+Location: OEIS A248802, the first conjecture in Wu’s October 21, 2019 comment. The entry heading defines the sequence.
+
+Registration kind: `open-question`
+
+Chai Wah Wu proposed the conjecture. The sequence entry credits Arkadiusz Wesolowski. Ralf Stephan’s May 26, 2026 comment credits the proof to an autonomous AI agent and cites the paper by George Tsoukalas and coauthors and links to Lean files.
+
+Previous manuscript commit: `6267d9d68fea584bbdc7c2c6d651592fd87a9e87`
+
+## 中文题面
+
+对每个非负整数 $k$，记 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第一个猜想断言
+$$
+a(10n+2)=67.
+$$
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
