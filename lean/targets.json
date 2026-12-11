@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-002929-9140-WuA248802ConjectureOneLeastPrimeFactor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $k$, let $a(k)$ be the least prime factor of $2^{2^k+2}+3$. Wu’s first conjecture asserts that\n$$\na(10n+2)=67.\n$$",
+          "title": "Wu’s first least-prime-factor conjecture for OEIS A248802",
+          "value": "This assertion determines the least prime factor of a doubly exponential expression on an entire arithmetic progression."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $k$，记 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第一个猜想断言\n$$\na(10n+2)=67.\n$$",
+          "title": "Chai Wah Wu 关于 OEIS A248802 最小素因子的第一个猜想",
+          "value": "这一命题确定了双重指数表达式在整个等差指标数列上的最小素因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Chai Wah Wu"
+        ],
+        "locator": "OEIS A248802, the first conjecture in Wu’s October 21, 2019 comment. The entry heading defines the sequence.",
+        "path": "README.md",
+        "prior_credit": "Chai Wah Wu proposed the conjecture. The sequence entry credits Arkadiusz Wesolowski. Ralf Stephan’s May 26, 2026 comment credits the proof to an autonomous AI agent and cites the paper by George Tsoukalas and coauthors and links to Lean files.",
+        "revision": "6267d9d68fea584bbdc7c2c6d651592fd87a9e87",
+        "sha256": "8097e2b235e32311b98e90db75f7e2274034c43f8704284557bfa7673bd6fd13"
+      },
+      "state": "preparing",
+      "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
+    }
+  }
 }
