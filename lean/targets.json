@@ -24,6 +24,30 @@
           "value": "这一命题确定了双重指数表达式在整个等差指标数列上的最小素因子。"
         }
       },
+      "review": {
+        "boundary_cases": "At parameter zero the index is two and the inner power of two has value four. The outer exponent is six, and the same least prime factor equality is required.",
+        "correspondence": {
+          "conclusion": "At each selected index the least prime factor equals sixty-seven. The target retains the positive universal equality.",
+          "correspondence": "The target replaces the named sequence value with its definition at the index ten times the parameter plus two and uses the natural least prime factor.",
+          "definitions": "The entry heading defines the sequence as the least prime factor of the outer power of two plus three. The exponent of that outer power is two raised to the sequence index, plus two.",
+          "hypotheses": "The parameter ranges over all nonnegative integers including zero. The conjecture imposes no further condition on that parameter.",
+          "reviewer": "site-review-yYsHSO9CjgQ2hlia9iSF9X0SadKgP6YAxOhqP2IGffA",
+          "scope": "The target covers the complete independently numbered first conjecture in Wu’s 2019 comment, with its original progression and full parameter range.",
+          "source_statement": "Wu’s first conjecture in the October 2019 OEIS comment asserts that the sequence value is sixty-seven at every index ten times a nonnegative integer plus two."
+        },
+        "dependencies": "The target uses Mathlib for the natural least prime factor and standard natural-number arithmetic. The sequence definition is inlined at the selected index.",
+        "domains": "Both the parameter and the substituted sequence index are natural numbers, and the nested powers and least prime factor are likewise computed over natural numbers.",
+        "evidence": {
+          "audit_sha256": "d354d6ff71ef5546a677a28b995751706253f6f6543e31e17d653d2bbc99682d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3b321f00e75b87b357d1977e0364c8c1c3b9bdbe94efec4a6608da44f397ae34"
+        },
+        "nonvacuity": "The natural parameter type includes zero, and every natural parameter gives an index at least two and a positive integer greater than one to factor.",
+        "preparer": "site-publication-5cc753ac04db59594f76dfabf7d7cdd358b8428e",
+        "reviewer": "site-review-yYsHSO9CjgQ2hlia9iSF9X0SadKgP6YAxOhqP2IGffA",
+        "source_sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e",
+        "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
+      },
       "source": {
         "authors": [
           "Chai Wah Wu"
@@ -34,7 +58,7 @@
         "revision": "5cc753ac04db59594f76dfabf7d7cdd358b8428e",
         "sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
     }
   }
