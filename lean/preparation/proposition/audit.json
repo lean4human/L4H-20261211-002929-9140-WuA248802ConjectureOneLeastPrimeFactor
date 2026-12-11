@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first selected index is two. At that index the exponent of the outer two is six and the addend three is outside that power.",
+      "clause": "sequence-definition",
+      "conclusion": "The target’s left side is exactly the sequence value at the selected index, with the least prime factor calculated on the full integer.",
+      "definitions": "The target first takes two to the selected index and adds two to form the outer exponent. After the outer power it adds three and takes the natural least prime factor.",
+      "dependencies": "The substitution uses standard arithmetic on natural numbers and the Mathlib definition of the least prime factor.",
+      "hypotheses": "The sequence index is nonnegative because it is two plus ten times the natural parameter. The entry’s zero-based indexing admits all selected indices.",
+      "nonvacuity": "The integer being factored exceeds one at each selected index, so the operation is the least prime factor on its mathematical domain.",
+      "quantifiers": "The source defines the sequence at each nonnegative index. The target applies that definition to every index selected by the natural parameter.",
+      "scope_and_credit": "The sequence heading supplies the definition. The entry credits Arkadiusz Wesolowski and Wu’s separately signed comment supplies the assertion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is a member of the Lean natural numbers and gives index two, as required by the frozen manuscript.",
+      "clause": "parameter-domain",
+      "conclusion": "The least-prime-factor equality is required for every parameter in the domain of the quantifier.",
+      "definitions": "The quantified variable is the parameter of the progression. The sequence index is ten times that parameter plus two.",
+      "dependencies": "The parameter domain and progression use the Lean natural number type with its standard arithmetic and indexing.",
+      "hypotheses": "The type of the parameter enforces the nonnegativity condition. Wu’s first conjecture imposes no additional restriction.",
+      "nonvacuity": "Zero belongs to the quantified type and the statement has no extra antecedent restricting it.",
+      "quantifiers": "The universal binder over the natural numbers ranges over precisely the integers that are greater than or equal to zero.",
+      "scope_and_credit": "The range is stated in Wu’s first numbered conjecture. His later numbered exclusions specify the scopes of other conjectures.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The asserted equality also applies at the first index two, which arises from parameter zero in the original progression.",
+      "clause": "asserted-equality",
+      "conclusion": "The right side is exactly sixty-seven. The assertion is equality of the least prime factor with that value.",
+      "definitions": "The sequence value at ten times the parameter plus two expands to the natural least prime factor of the specified doubly exponential integer.",
+      "dependencies": "The equality compares natural numbers and uses the arithmetic and least prime factor supplied by Mathlib.",
+      "hypotheses": "The equality is under the natural parameter binder alone, which expresses Wu’s assumption that the integer parameter is nonnegative.",
+      "nonvacuity": "The progression contains index two and an index for each successive natural parameter. Each corresponding integer admits a prime factor.",
+      "quantifiers": "The equality is the body of the universal statement over natural parameters, covering every index described by the progression.",
+      "scope_and_credit": "The asserted equality belongs to Chai Wah Wu’s conjecture of October 2019. Ralf Stephan’s later comment reports a proof of that same equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3b321f00e75b87b357d1977e0364c8c1c3b9bdbe94efec4a6608da44f397ae34",
+  "repository": "lean4human/L4H-20261211-002929-9140-WuA248802ConjectureOneLeastPrimeFactor",
+  "reviewer_operation": "site-review-yYsHSO9CjgQ2hlia9iSF9X0SadKgP6YAxOhqP2IGffA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The OEIS entry heading and offset give the least prime factor definition and the domain of its index. Wu’s first numbered conjecture states one equality at every index ten times a nonnegative integer plus two, including the first index. The frozen bilingual statements and assumptions, the natural number binder, and the least prime factor expression account for each component of that assertion. The remaining numbered conjectures are separate questions.",
+  "source_digest": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e",
+  "target_id": "proposition"
+}

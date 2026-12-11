@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For each nonnegative integer $k$, let $a(k)$ be the least prime factor of $2^{2^k+2}+3$.",
+      "id": "sequence-definition",
+      "lean_fragment": "Nat.minFac ((2 : ℕ) ^ (2 ^ (10 * n + 2) + 2) + 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The equality is asserted for every integer $n\\ge 0$, including $n=0$.",
+      "id": "parameter-domain",
+      "lean_fragment": "∀ n : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\na(10n+2)=67.\n$$",
+      "id": "asserted-equality",
+      "lean_fragment": "∀ n : ℕ, Nat.minFac ((2 : ℕ) ^ (2 ^ (10 * n + 2) + 2) + 3) = 67",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5cc753ac04db59594f76dfabf7d7cdd358b8428e",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement asks for one universal equality. At every index in the progression, the least prime factor of the corresponding integer must equal sixty-seven, including the initial index two.",
+      "credit": "Chai Wah Wu proposed the first conjecture in his October 21, 2019 comment on OEIS A248802. The entry credits Arkadiusz Wesolowski. On May 26, 2026, Ralf Stephan reported a proof by an autonomous AI agent and pointed to a paper by George Tsoukalas and coauthors and to Lean files.",
+      "motivation": "The sequence records least prime factors of doubly exponential integers. Wu’s first conjecture asks whether the factor is always sixty-seven at the indices starting at two and increasing by ten.",
+      "statement": "For each nonnegative integer $k$, let $a(k)$ be the least prime factor of $2^{2^k+2}+3$. Wu’s first conjecture asserts that\n$$\na(10n+2)=67.\n$$",
+      "title": "Wu’s first least-prime-factor conjecture for OEIS A248802"
+    },
+    "zh": {
+      "contribution": "形式化目标要求一个全称等式。对等差数列上的每个指标，包括起始指标二，对应正整数的最小素因子都须等于六十七。",
+      "credit": "Chai Wah Wu 于二零一九年十月二十一日在 OEIS A248802 的评论中提出第一个猜想。数列条目署名为 Arkadiusz Wesolowski。Ralf Stephan 于二零二六年五月二十六日报告一个自主人工智能代理已给出证明，并指向 George Tsoukalas 等人的论文与 Lean 文件。",
+      "motivation": "这个数列记录双重指数表达式所给正整数的最小素因子。吴氏第一猜想问的是，在从二起每次增加十的整条等差数列上，最小素因子是否总为六十七。",
+      "statement": "对每个非负整数 $k$，记 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第一个猜想断言\n$$\na(10n+2)=67.\n$$",
+      "title": "Chai Wah Wu 关于 OEIS A248802 最小素因子的第一个猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-002929-9140-WuA248802ConjectureOneLeastPrimeFactor",
+  "review_scope": {
+    "boundary_cases": "At parameter zero the index is two and the inner power of two has value four. The outer exponent is six, and the same least prime factor equality is required.",
+    "correspondence": {
+      "conclusion": "At each selected index the least prime factor equals sixty-seven. The target retains the positive universal equality.",
+      "correspondence": "The target replaces the named sequence value with its definition at the index ten times the parameter plus two and uses the natural least prime factor.",
+      "definitions": "The entry heading defines the sequence as the least prime factor of the outer power of two plus three. The exponent of that outer power is two raised to the sequence index, plus two.",
+      "hypotheses": "The parameter ranges over all nonnegative integers including zero. The conjecture imposes no further condition on that parameter.",
+      "reviewer": "site-review-yYsHSO9CjgQ2hlia9iSF9X0SadKgP6YAxOhqP2IGffA",
+      "scope": "The target covers the complete independently numbered first conjecture in Wu’s 2019 comment, with its original progression and full parameter range.",
+      "source_statement": "Wu’s first conjecture in the October 2019 OEIS comment asserts that the sequence value is sixty-seven at every index ten times a nonnegative integer plus two."
+    },
+    "dependencies": "The target uses Mathlib for the natural least prime factor and standard natural-number arithmetic. The sequence definition is inlined at the selected index.",
+    "domains": "Both the parameter and the substituted sequence index are natural numbers, and the nested powers and least prime factor are likewise computed over natural numbers.",
+    "nonvacuity": "The natural parameter type includes zero, and every natural parameter gives an index at least two and a positive integer greater than one to factor.",
+    "preparer": "site-publication-5cc753ac04db59594f76dfabf7d7cdd358b8428e",
+    "reviewer": "site-review-yYsHSO9CjgQ2hlia9iSF9X0SadKgP6YAxOhqP2IGffA",
+    "source_sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e",
+    "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Chai Wah Wu"
+    ],
+    "locator": "OEIS A248802, the first conjecture in Wu’s October 21, 2019 comment. The entry heading defines the sequence.",
+    "path": "README.md",
+    "prior_credit": "Chai Wah Wu proposed the conjecture. The sequence entry credits Arkadiusz Wesolowski. Ralf Stephan’s May 26, 2026 comment credits the proof to an autonomous AI agent and cites the paper by George Tsoukalas and coauthors and links to Lean files.",
+    "revision": "5cc753ac04db59594f76dfabf7d7cdd358b8428e",
+    "sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e"
+  },
+  "source_digest": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e",
+  "sources": {
+    "README.md": {
+      "sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, Nat.minFac ((2 : ℕ) ^ (2 ^ (10 * n + 2) + 2) + 3) = 67\n",
+    "state": "preparing",
+    "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
+  },
+  "target_id": "proposition"
+}
