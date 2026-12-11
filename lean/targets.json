@@ -11,7 +11,7 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "written-result",
+      "kind": "open-question",
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $k$, let $a(k)$ be the least prime factor of $2^{2^k+2}+3$. Wu’s first conjecture asserts that\n$$\na(10n+2)=67.\n$$",
@@ -31,8 +31,8 @@
         "locator": "OEIS A248802, the first conjecture in Wu’s October 21, 2019 comment. The entry heading defines the sequence.",
         "path": "README.md",
         "prior_credit": "Chai Wah Wu proposed the conjecture. The sequence entry credits Arkadiusz Wesolowski. Ralf Stephan’s May 26, 2026 comment credits the proof to an autonomous AI agent and cites the paper by George Tsoukalas and coauthors and links to Lean files.",
-        "revision": "6267d9d68fea584bbdc7c2c6d651592fd87a9e87",
-        "sha256": "8097e2b235e32311b98e90db75f7e2274034c43f8704284557bfa7673bd6fd13"
+        "revision": "5cc753ac04db59594f76dfabf7d7cdd358b8428e",
+        "sha256": "b8d2e450f1697dfe6e27254e9ae5e8475266f1e0c40c17795df3a7c5a7462b8e"
       },
       "state": "preparing",
       "target_digest": "181cf5366806538674dbeccf44a0ff2ac8249fb2f029c66119878870fbf38b2e"
